@@ -22,6 +22,10 @@ description: "微信表情包创作系统。以分阶段工作流驱动生图、
 
 
 
+## Web Motion 动态表情
+
+用户指定用代码从 Base 图建模、使用 Web Motion 或修正双人比例和肩口时，按 [Base 图到 Web Motion 动态表情](reference/web-motion-base.md) 核对原貌、动作、实际 GIF 和微信配套后再投递。
+
 ## AI 统一执行协议
 
 <system-goal>
